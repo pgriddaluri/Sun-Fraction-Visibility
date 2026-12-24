@@ -1,2 +1,2 @@
 # Sun-Fraction-Visibility
-Python tools for satellite solar visibility: computes ECI Sun vectors (eci_sun_vector.py), visible Sun disk fraction amid Earth occlusion (sun_frac_visible.py), and time-stepped full-sunlight timing (find_full_sun.py).
+Python utilities for satellite solar visibility: computes ECI Sun position vectors from UTC timestamps (eci_sun_vector.py) and visible Sun disk fraction amid Earth occlusion from ECI coordinates (sun_frac_visible.py).
